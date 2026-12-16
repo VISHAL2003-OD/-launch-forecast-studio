@@ -75,3 +75,12 @@ https://huggingface.co/vishal-kumar-ai/launch-forecast-studio-gemma-3-4b
 
 ### GitHub Repository
 https://github.com/VISHAL2003-OD/-launch-forecast-studio
+
+
+
+## 🔗 Project Resources
+
+- **Kaggle Notebook:** https://www.kaggle.com/code/inworkvishalkumar/launch-forecast-studio-ai-adoption-predictor
+- **Kaggle Dataset:** https://www.kaggle.com/datasets/inworkvishalkumar/launch-forecast-studio-product-launch-analytics
+- **Hugging Face Model:** https://huggingface.co/vishal-kumar-ai/launch-forecast-studio-gemma-3-4b
+- **GitHub Repository:** https://github.com/VISHAL2003-OD/-launch-forecast-studio
