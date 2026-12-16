@@ -62,3 +62,16 @@ To help businesses make more informed product launch decisions through AI-powere
 ---
 
 *Built as an AI innovation project for product launch intelligence.*
+
+
+
+## 🔗 Project Resources
+
+### Kaggle Notebook
+https://www.kaggle.com/code/inworkvishalkumar/launch-forecast-studio-ai-adoption-predictor
+
+### Hugging Face Model
+https://huggingface.co/vishal-kumar-ai/launch-forecast-studio-gemma-3-4b
+
+### GitHub Repository
+https://github.com/VISHAL2003-OD/-launch-forecast-studio
